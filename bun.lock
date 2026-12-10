@@ -5,19 +5,19 @@
     "": {
       "name": "petithub",
       "dependencies": {
-        "@hono/swagger-ui": "latest",
-        "@hono/zod-openapi": "latest",
-        "@octokit/core": "latest",
-        "@octokit/plugin-rest-endpoint-methods": "latest",
-        "hono": "latest",
+        "@hono/swagger-ui": "^0.6.1",
+        "@hono/zod-openapi": "^1.6.3",
+        "@octokit/core": "^7.0.8",
+        "@octokit/plugin-rest-endpoint-methods": "^18.0.0",
+        "hono": "^5.0.0",
       },
       "devDependencies": {
-        "@cloudflare/workers-types": "latest",
-        "@hono/vite-cloudflare-pages": "latest",
-        "@hono/vite-dev-server": "latest",
-        "typescript": "latest",
-        "vite": "latest",
-        "wrangler": "latest",
+        "@cloudflare/workers-types": "^5.20261014.1",
+        "@hono/vite-cloudflare-pages": "^0.4.3",
+        "@hono/vite-dev-server": "^0.26.1",
+        "typescript": "^7.0.2",
+        "vite": "^8.3.4",
+        "wrangler": "^4.151.0",
       },
     },
   },
@@ -292,7 +292,7 @@
 
     "fsevents": ["fsevents@2.3.3", "", { "os": "darwin" }, "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="],
 
-    "hono": ["hono@4.13.13", "", {}, "sha512-CQ46U0ZkAGmbT/4UxdzzGJpacP2IeKgY4a5/tOI9AABbpOMfK739wfDXmv1usCk+3RkKj1hQy4/fjhiwa2xlrA=="],
+    "hono": ["hono@5.0.1", "", {}, "sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw=="],
 
     "json-with-bigint": ["json-with-bigint@3.5.12", "", {}, "sha512-uwbF/wSSuOgC7qqlq27Xp5B6a2MHVug3t0idZdTqu0JnlFvgJuH7ju+KAk/J06C7GfhoYy2gnb9wz2INqcne7w=="],
 
